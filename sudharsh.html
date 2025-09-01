@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Frontend Developer</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: linear-gradient(180deg, #0d122c 0%, #001233 100%);
+    font-family: 'Roboto', sans-serif;
+    color: #bbb;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    font-size: 14px;
+  }
+
+  .branding {
+    color: #2979ff;
+  }
+
+  .tagline {
+    font-size: 12px;
+    background-color: #15294b;
+    color: #5fa1ff;
+    padding: 3px 9px;
+    border-radius: 7px;
+    display: inline-block;
+    margin-top: 4px;
+    letter-spacing: 0.5px;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+
+  nav ul li {
+    margin-left: 30px;
+    font-weight: 400;
+  }
+
+  nav ul li a {
+    color: #eee;
+    text-decoration: none;
+    padding-bottom: 4px;
+    transition: all 0.3s ease;
+  }
+
+  nav ul li a.active,
+  nav ul li a:hover {
+    color: #2979ff;
+    border-bottom: 2px solid #2979ff;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  main {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    align-items: center;
+  }
+
+  .content-left {
+    max-width: 600px;
+  }
+
+  .title-1 {
+    font-size: 56px;
+    font-weight: 900;
+    color: #eee;
+    margin: 0;
+  }
+
+  .title-2 {
+    font-size: 56px;
+    font-weight: 900;
+    color: #2979ff;
+    margin: 0 0 15px 0;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    color: #ddd;
+  }
+
+  .tags {
+    margin-bottom: 25px;
+  }
+
+  .tag {
+    display: inline-block;
+    background-color: rgba(51, 102, 204, 0.5);
+    color: #bbb;
+    padding: 6px 14px;
+    margin-right: 10px;
+    border-radius: 14px;
+    font-size: 14px;
+    cursor: default;
+  }
+
+  .buttons {
+    margin-bottom: 30px;
+  }
+
+  .button {
+    background-color: #15294b;
+    color: #eee;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+  }
+
+  .button:hover {
+    background-color: #2979ff;
+  }
+
+  .button svg {
+    margin-left: 6px;
+    fill: #eee;
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 15px;
+  }
+
+  .social-icons button {
+    background: #15294b;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .social-icons button:hover {
+    background: #2979ff;
+  }
+
+  .social-icons svg {
+    width: 18px;
+    height: 18px;
+    fill: #eee;
+  }
+
+  .image-right {
+    max-width: 450px;
+  }
+
+  .image-right img {
+    width: 100%;
+    height: auto;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="branding">Sudharsan</div>
+    <div class="tagline">⚡ Ready to Innovate</div>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Portofolio</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="content-left">
+    <h1 class="title-1">Frontend</h1>
+    <h1 class="title-2">Developer</h1>
+    <p class="subtitle">Creating Innovative, Functional, and User-Friendly Websites for Digital Solutions.</p>
+
+    <div class="tags">
+      <span class="tag">React</span>
+      <span class="tag">Javascript</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">css</span>
+    </div>
+
+    <div class="buttons">
+      <a href="#" class="button" target="_blank" rel="noopener noreferrer">
+        Projects
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#" class="button">
+        Contact
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a1 1 0 0 0 1.22 0L20 8m-17 8h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"/></svg>
+      </a>
+    </div>
+
+    <div class="social-icons">
+      <button aria-label="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 .5C5.4.5 0 5.9 0 12.5c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.5-4-1.5-.6-1.4-1.4-1.7-1.4-1.7-1.2-.8.1-.8.1-.8 1.3.1 2 1.3 2 1.3 1.2 2.1 3.2 1.5 4 .1.1-.7.5-1.5 1-1.9-2.7-.3-5.5-1.3-5.5-6 0-1.3.4-2.4 1.2-3.3-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.3a11.4 11.4 0 0 1 6 0c2.3-1.6 3.3-1.3 3.3-1.3.6 1.7.2 3 .1 3.3.8.9 1.2 2 1.2 3.3 0 4.7-2.8 5.6-5.5 5.9.5.5 1 1.4 1 2.8v4.2c0 .3.2.7.8.6 4.8-1.6 8.2-6.1 8.2-11.4C24 5.9 18.6.5 12 .5z"/></svg>
+      </button>
+      <button aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.02 8h5v15h-5v-15Zm7.972 0h4.8v2h.06c.67-1.3 2.29-2.7 4.7-2.7 5 0 5.93 3.3 5.93 7.5v8.2h-5v-7.5c0-1.8-.03-4.2-2.55-4.2-2.57 0-2.97 2-2.97 4v7.7h-5v-15Z"/></svg>
+      </button>
+      <button aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M7 2c-2.2 0-4 1.8-4 4v12c0 2.2 1.8 4 4 4h10c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4H7zm10 3.4A1.6 1.6 0 0 1 18.4 7 1.6 1.6 0 0 1 16.8 9 1.6 1.6 0 0 1 15.4 7 1.6 1.6 0 0 1 17 5.4zm-5 2.6A5 5 0 1 0 17 15a5 5 0 0 0-5-5z"/></svg>
+      </button>
+    </div>
+  </section>
+  <section class="image-right">
+    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Developer Illustration" />
+  </section>
+</main>
+</body>
+</html>
